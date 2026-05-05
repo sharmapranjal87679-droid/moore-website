@@ -1,0 +1,22 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@600;700;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Poppins", sans-serif;
+  
+  --color-navy: #0D1B2A;
+  --color-orange: #F97316;
+  --color-charcoal: #1A1A2E;
+  --color-light-gray: #F8F9FA;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+.markdown-body {
+  @apply text-charcoal leading-relaxed;
+}
